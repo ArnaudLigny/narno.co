@@ -1,8 +1,8 @@
 ---
 blocks:
-  - name: social
-  - name: content
-  - name: links
+  - type: social
+  - type: content
+  - type: links
     items:
       - title: Mon blog
         url: https://narno.com/blog/
